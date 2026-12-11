@@ -55,6 +55,16 @@ Building production-grade AI infrastructure, hybrid local/cloud inference pipeli
 [![Email](https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:your-email@example.com)
 [![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/AryanChauhan4547)
 
+<div align="left">
+
+# Aryan Chauhan
+**Cloud & DevOps Engineer · Full-Stack & AI Systems Builder**
+
+Building production-grade AI infrastructure, hybrid local/cloud inference pipelines, and scalable full-stack web systems. Currently pursuing **MCA in Cloud & DevOps**.
+
+[![Email](https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/AryanChauhan4547)
+
 </div>
 
 ---
