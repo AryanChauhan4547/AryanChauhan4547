@@ -20,6 +20,14 @@ I value readable code, careful handling of credentials and user data, useful tes
 
 ## Selected work
 
+### [DEADLY ROADS: World Truck & Bus Simulator](https://github.com/AryanChauhan4547/deadly-roads) *(Private Repository)*
+
+A web-first 3D extreme Himalayan off-road truck and passenger bus driving simulator built with Babylon.js, Havok WebAssembly physics, React, TypeScript, and VitePWA.
+
+- **5.1 km single-lane cliff corridor** (`2.8–4.5 m` wide) with zero guardrails or invisible walls, `200–450 m` gorge drops, water-crossing fords, widened passing bays, and an alternate ridge bypass (`seg-alt-ridge`).
+- **Heavy-vehicle simulation & 18-channel destruction:** Original multi-part articulated truck (`Garuda K-650 6x4`) and mountain coach (`Himachal Sherpa 420 4x4`) with `120 Hz` Havok lockstep suspension, thermal brake fade, vertex denting, cracked windshields, and winch/tow recovery.
+- **Autonomous Living World AI & PWA persistence:** Local AI traffic negotiating narrow passing bays and rerouting around physical Havok rockfalls, dynamic weather/day-night cycles, procedural Web Audio synthesis, IndexedDB save/load, 21 Vitest tests, and Desktop/Mobile Playwright E2E coverage.
+
 ### [Sipp 2.0](https://github.com/AryanChauhan4547/sipp) · [Try the web preview](https://aryanchauhan4547.github.io/sipp/)
 
 A hydration tracker for iPhone and Android. I built the liquid dashboard with Skia and added a garden that grows with daily progress.
