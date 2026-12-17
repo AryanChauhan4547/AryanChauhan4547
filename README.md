@@ -20,29 +20,25 @@ I value readable code, careful handling of credentials and user data, useful tes
 
 ## Selected work
 
+### [Sipp 2.0](https://github.com/AryanChauhan4547/sipp) · [Try the web preview](https://aryanchauhan4547.github.io/sipp/)
+
+A hydration tracker for iPhone and Android. I built the liquid dashboard with Skia and added a garden that grows with daily progress.
+
+- Log water from iOS reminders and the Dynamic Island or use Android home screen widgets.
+- Explore a timeline of drinks, review weekly patterns and export a local backup.
+- The web preview showcases the interface. Live Activities run in the native iPhone app.
+
 ### [Omni AI](https://github.com/AryanChauhan4547/multi-ap)
 
-A multi-provider AI workspace built around cloud inference and local model workers.
+A workspace for comparing cloud models and running local inference with Ollama. It combines streaming chat, image generation and authenticated worker jobs with a Next.js frontend and PostgreSQL storage.
 
-- Next.js, React, TypeScript, PostgreSQL, and Prisma
-- Provider adapters, streamed chat, and Ollama worker routing
-- Authentication, usage controls, and a documented deployment path
-- Actively developed; provider availability and unfinished areas are called out in the repository status and roadmap
+[Model catalog](https://github.com/AryanChauhan4547/multi-ap/blob/main/src/lib/flagship-models.ts) · [Deployment guide](https://github.com/AryanChauhan4547/multi-ap/blob/main/docs/deployment/setup.md)
 
-### [ScamShield AI](https://github.com/AryanChauhan4547/ScamShield-AI)
+### [ORBIT 2.1](https://github.com/AryanChauhan4547/orbit-mac)
 
-An explainable Python and Streamlit prototype for examining suspicious URLs and messages.
+A macOS maintenance and diagnostics toolkit for Apple Silicon and Intel Macs. It uses Python and SQLite to keep history local, runs without sudo and includes a read-only self-test.
 
-- Shows which rule-based indicators matched and why
-- Includes session-only scan history and CSV export
-- Does not visit submitted URLs or claim to replace security tools
-
-### [Sipp](https://github.com/AryanChauhan4547/sipp)
-
-An Expo and TypeScript hydration-tracking app with Skia animation, motion, local persistence, and analytics screens.
-
-- Native-oriented Expo project with Android and iOS build configuration
-- UI and local reminder preferences are implemented; operating-system reminder delivery and device runtime verification remain in progress
+[Installation and checks](https://github.com/AryanChauhan4547/orbit-mac#readme) · [DMG builder](https://github.com/AryanChauhan4547/orbit-mac/blob/main/scripts/build-release.sh)
 
 ## Engineering interests
 
