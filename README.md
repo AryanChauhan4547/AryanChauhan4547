@@ -20,13 +20,13 @@ I value readable code, careful handling of credentials and user data, useful tes
 
 ## Selected work
 
-### [DEADLY ROADS: World Truck & Bus Simulator](https://github.com/AryanChauhan4547/deadly-roads-simulator) *(Private Repository)*
+### [DEADLY ROADS: World Truck & Bus Simulator](https://github.com/AryanChauhan4547/deadly-roads-simulator) · Public project
 
-A web-first 3D extreme Himalayan off-road truck and passenger bus driving simulator built with Babylon.js, Havok WebAssembly physics, React, TypeScript, and VitePWA.
+Drive an original cargo truck or mountain coach on a 5.147 km Himalayan cliff route, with Babylon.js rendering and Havok physics in the browser.
 
-- **5.1 km single-lane cliff corridor** (`2.8–4.5 m` wide) with zero guardrails or invisible walls, `200–450 m` gorge drops, water-crossing fords, widened passing bays, and an alternate ridge bypass (`seg-alt-ridge`).
-- **Heavy-vehicle simulation & 18-channel destruction:** Original multi-part articulated truck (`Garuda K-650 6x4`) and mountain coach (`Himachal Sherpa 420 4x4`) with `120 Hz` Havok lockstep suspension, thermal brake fade, vertex denting, cracked windshields, and winch/tow recovery.
-- **Autonomous Living World AI & PWA persistence:** Local AI traffic negotiating narrow passing bays and rerouting around physical Havok rockfalls, dynamic weather/day-night cycles, procedural Web Audio synthesis, IndexedDB save/load, 28 Vitest tests, and Desktop/Mobile Playwright E2E coverage.
+- **[Browse and run the playtest](https://github.com/AryanChauhan4547/deadly-roads-simulator/tree/muse/realism-playtest)** — cargo and passenger missions, live cab gauges, unmarked single-lane traffic negotiation, physical road debris, crew clearing, and ford water that affects the vehicle.
+- **[Rainy Night practice](https://github.com/AryanChauhan4547/deadly-roads-simulator/tree/muse/rainy-night-preview)** — play the wet-night route on a separate practice journal without overwriting the career save.
+- **[Verification and device baseline](https://github.com/AryanChauhan4547/deadly-roads-simulator/blob/muse/realism-playtest/docs/gameplay/MAC_BASELINE.md)** — automated simulation and browser checks, with software-renderer results kept separate from physical Mac performance. Native ports are in planning, not released.
 
 ### [Sipp 2.0](https://github.com/AryanChauhan4547/sipp) · [Try the web preview](https://aryanchauhan4547.github.io/sipp/)
 
