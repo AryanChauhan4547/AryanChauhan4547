@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Aryan%20Chauhan&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MCA%20Cloud%20%26%20DevOps%20%C2%B7%20Game%2C%20AI%20%26%20Systems%20Builder&descAlignY=58&descSize=18" alt="Aryan Chauhan banner" width="100%" />
+<img src="assets/banner.png" alt="Aryan Chauhan — MCA Cloud and DevOps, Game AI and Systems Builder" width="100%" />
 
 <img src="assets/aryan-anime-profile.png" alt="Aryan Chauhan anime profile artwork" width="220" />
 
