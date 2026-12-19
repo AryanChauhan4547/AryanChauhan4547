@@ -56,10 +56,33 @@ Ollama workers. Next.js frontend, PostgreSQL storage.
 
 ## Tech stack
 
-**Languages:** TypeScript · JavaScript · Python · Kotlin
+<div align="center">
+
+<strong>Languages</strong><br />
+<img src="https://skillicons.dev/icons?i=ts,js,py,kotlin,swift&theme=dark" alt="TypeScript, JavaScript, Python, Kotlin and Swift" />
+
+<br /><br />
+<strong>Game / 3D / Web</strong><br />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,vite,threejs&theme=dark" alt="React, Next.js, Node.js, Vite and Three.js" /><br />
+<img src="https://img.shields.io/badge/Babylon.js-CC292B?style=for-the-badge&logo=babylondotjs&logoColor=white" alt="Babylon.js" />
+<img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL" />
+
+<br /><br />
+<strong>Apps</strong><br />
+<img src="https://skillicons.dev/icons?i=androidstudio,apple&theme=dark" alt="Android and macOS" /><br />
+<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo / React Native" />
+
+<br /><br />
+<strong>Cloud / DevOps</strong><br />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,git,github,linux&theme=dark" alt="Docker, Kubernetes, AWS, GitHub Actions, Git, GitHub and Linux" />
+
+</div>
+
+**Languages:** TypeScript · JavaScript · Python · Kotlin · Swift
 **Game/3D:** Babylon.js · Havok physics · WebGL · PWA
-**Apps:** React · Next.js · React Native/Expo · Jetpack Compose · Node.js
-**Data/DevOps:** PostgreSQL · SQLite · Docker · Linux · Git · CI/CD · Cloud & DevOps (MCA focus)
+**Apps:** React · Next.js · React Native/Expo · Jetpack Compose · Android · macOS · Node.js · Vite
+**Data/DevOps:** PostgreSQL · SQLite · Docker · Kubernetes · AWS/Cloud · Linux · Git · GitHub Actions · CI/CD · Cloud & DevOps (MCA focus)
 
 ## About
 
